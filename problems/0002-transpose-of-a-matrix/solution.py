@@ -1,3 +1,5 @@
+import numpy as np
+
 def transpose_matrix(a: list[list[int|float]]) -> list[list[int|float]]:
     """
     Transpose a 2D matrix by swapping rows and columns.
@@ -10,16 +12,10 @@ def transpose_matrix(a: list[list[int|float]]) -> list[list[int|float]]:
     """
     # Your code here
 
-    n_rows = len(a)
-    n_columns = len(a[0])
+    a_new = [[0 for j in range(len(a))] for i in range(len(a[0]))]
 
-    final = []
+    for i in range(len(a)):
+        for j in range(len(a[0])):
+            a_new[j][i] = a[i][j]
 
-    for i in range(n_columns):
-        b = []
-        for j in range(n_rows):
-            b.append(a[j][i])
-        final.append(b)
-    return final
-
-    pass
+    return a_new
