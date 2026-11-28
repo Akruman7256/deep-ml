@@ -1,18 +1,16 @@
+import numpy as np
+
 def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|float]:
-	# Return a list where each element is the dot product of a row of 'a' with 'b'.
-	# If the number of columns in 'a' does not match the length of 'b', return -1.
-	
-	if(len(a[0]) != len(b)):
-		return -1
+    # Return a list where each element is the dot product of a row of 'a' with 'b'.
+    # If the number of columns in 'a' does not match the length of 'b', return -1.
 
-	sum=[]
-	for row in a:
-		row_sum=0
-		for i in range(len(b)):
-			row_sum += row[i] *b[i]
-		sum.append(row_sum)
+    a = np.array(a)
+    b = np.array(b)
+    # a is 3x3 and b is 3x1
+    if a.shape[1]!=b.shape[0]:
+        return -1
+    
+    dot_p = np.dot(a,b)
+    dot_p = dot_p.tolist()
 
-	return sum 
-	
-	pass
-
+    return dot_p
