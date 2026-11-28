@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:50:55.873Z",
+  "generated_at": "2026-11-28T13:25:15.289Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -453,6 +453,19 @@
       "last_pushed_at": "2026-11-28T12:50:55.077Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:1250": {
+      "kind": "problem",
+      "id": "1250",
+      "title": "Reverse a Singly Linked List",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/1250",
+      "path": "problems/1250-reverse-a-singly-linked-list",
+      "first_solved_at": "2026-11-28T13:25:14.452Z",
+      "last_pushed_at": "2026-11-28T13:25:14.452Z",
+      "language": "python",
+      "lines": 67
     }
   }
 }
