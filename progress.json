@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:32:28.402Z",
+  "generated_at": "2026-11-28T12:50:55.873Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -440,6 +440,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-11-23T17:46:01.891Z",
       "last_pushed_at": "2026-11-23T17:46:01.891Z"
+    },
+    "problem:1233": {
+      "kind": "problem",
+      "id": "1233",
+      "title": "Apply a 2D Convolution",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1233",
+      "path": "problems/1233-apply-a-2d-convolution",
+      "first_solved_at": "2026-11-28T12:50:55.077Z",
+      "last_pushed_at": "2026-11-28T12:50:55.077Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
