@@ -13,6 +13,9 @@ def linear_regression_gradient_descent(X: np.ndarray, y: np.ndarray, alpha: floa
     Returns:
         Learned weights as a 1D array of shape (n,)
     """
+
+    #(Initialize input:X output:Y and weights:thera, given alpha and iterarions/epochs -> predictions = X@theta -> error = predictons - y -> gradient = factor * (X.T@error) -> theta = theta - alpha*gradient -> return theta)
+
     m, n = X.shape
     y = y.reshape(-1, 1)  # Ensure y is a column vector
     theta = np.zeros((n, 1))  # Initialize weights to zeros
