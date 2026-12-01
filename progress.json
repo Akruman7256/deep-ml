@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:20:43.064Z",
+  "generated_at": "2026-12-01T13:40:26.669Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -244,9 +244,9 @@
       "url": "https://www.deep-ml.com/problems/881",
       "path": "problems/0881-reshape-and-transpose-a-tensor",
       "first_solved_at": "2026-08-24T10:11:09.006Z",
-      "last_pushed_at": "2026-08-24T10:11:09.006Z",
+      "last_pushed_at": "2026-12-01T13:40:25.802Z",
       "language": "python",
-      "lines": 11
+      "lines": 9
     },
     "problem:173": {
       "kind": "problem",
