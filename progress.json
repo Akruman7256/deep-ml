@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:59:05.806Z",
+  "generated_at": "2026-12-04T13:29:30.615Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -529,6 +529,19 @@
       "last_pushed_at": "2026-12-02T07:59:04.943Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:275": {
+      "kind": "problem",
+      "id": "275",
+      "title": "Implement Stratified Train-Test Split",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/275",
+      "path": "problems/0275-implement-stratified-train-test-split",
+      "first_solved_at": "2026-12-04T13:29:29.918Z",
+      "last_pushed_at": "2026-12-04T13:29:29.918Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
